@@ -39,17 +39,17 @@ npm run preview    # serves the production build locally
 The `dist/` folder is plain static files and can be deployed to any host
 (Vercel, Netlify, GitHub Pages, Cloudflare Pages, S3, etc.).
 
-### GitHub Pages (automated)
+### GitHub Pages
 
-Pushes to `main` run [.github/workflows/deploy.yml](.github/workflows/deploy.yml)
-and publish to **https://dill2017.github.io/kurdish-underground-railroad/** (after
-Pages is enabled for the repo and the first workflow completes).
-
-Local production preview (root path, no repo prefix):
+After the repo is on GitHub, publish the built site to the `gh-pages` branch:
 
 ```bash
-npm run build && npm run preview
+npm install
+npm run deploy:pages
 ```
+
+The site will be at **https://dill2017.github.io/kurdish-underground-railroad/** once
+GitHub Pages is enabled (Settings → Pages → source: `gh-pages` branch).
 
 ## How to use
 
