@@ -86,9 +86,12 @@ primary human-rights record.
 
 ### Photographs
 
-Each location card shows a geographic/historical photograph loaded from
-**Wikimedia Commons**. Every image is freely licensed (CC BY / CC BY-SA / CC0
-/ public domain) and each card links to its source file and author credit.
+Each location card shows a photograph from **Wikimedia Commons** where possible
+featuring Kurdish people, survivors, or refugee movement tied to that stage of
+the route (late 1980s–early 1990s context). Steps that lack a suitable
+period-specific portrait keep geographic images (e.g. Tehran). Every image is
+freely licensed (CC BY / CC BY-SA / CC0 / public domain) and each card links to
+its source file and author credit.
 Image URLs use the stable `Special:FilePath` endpoint, and each card falls
 back to a captioned placeholder if an image ever fails to load. Attribution
 metadata lives alongside each step in

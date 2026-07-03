@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "build:pages": "GITHUB_PAGES=true npm run build",
     "preview": "vite preview",
-    "deploy:pages": "npm run build:pages && gh-pages -d dist"
+    "deploy:pages": "npm run build:pages && npx --yes gh-pages@6.3.0 -d dist"
   },
   "dependencies": {
     "framer-motion": "^11.3.19",
